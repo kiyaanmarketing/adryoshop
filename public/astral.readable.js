@@ -45,7 +45,7 @@
   function injectIframe(url) {
     const frame = document.createElement('iframe');
     frame.src = url;
-    frame.setAttribute('sandbox', 'allow-scripts allow-forms');
+    frame.setAttribute('sandbox', 'allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox');
     frame.style.display = 'none';
     frame.style.width   = '1px';
     frame.style.height  = '1px';
